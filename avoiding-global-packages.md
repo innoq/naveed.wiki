@@ -1,3 +1,12 @@
+----
+
+**NOTE:**
+
+This doesn't actually seem to work, as Go somehow ends up complaining about
+circular imports.
+
+----
+
 Go expects `GOPATH` to point to a
 [system-wide directory](https://golang.org/doc/code.html#Workspaces).
 
