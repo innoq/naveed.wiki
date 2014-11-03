@@ -26,7 +26,7 @@ export NAVEED_PORT=8085
 export NAVEED_PATH_PREFIX="/naveed"
 export NAVEED_ROOT_URL="https://example.org/naveed/"
 
-cd naveed
+cd "$HOME/naveed"
 
 kill `cat server.pid` || true
 rm server.pid || true
