@@ -35,6 +35,9 @@ mkdir -p lib/src
 ln -s ../../naveed lib/src/naveed || true
 go get github.com/gorilla/mux
 
+touch tokens.cfg
+mkdir -p preferences
+
 mkdir -p dist
 go build -o dist/naveed main.go
 nohup ./dist/naveed &
