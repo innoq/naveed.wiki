@@ -4,6 +4,7 @@ assumptions:
 * Go was [installed](https://golang.org/doc/install#tarball_non_standard) to
   `~/go`
 * custom `GOPATH` to [avoid global packages](avoiding-global-packages)
+* served via reverse proxy (thus internal vs. external)
 * internal host is `127.0.0.1`
 * internal port is `8085`
 * Naveed is mounted at `/naveed`
