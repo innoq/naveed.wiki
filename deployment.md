@@ -25,6 +25,9 @@ export NAVEED_HOST="127.0.0.1"
 export NAVEED_PORT=8085
 export NAVEED_PATH_PREFIX="/naveed"
 export NAVEED_ROOT_URL="https://example.org/naveed/"
+export NAVEED_USERS_URL="https://example.org/members/"
+export NAVEED_USERS_USERNAME="naveed"
+export NAVEED_USERS_PASSWORD="S33KR1T"
 
 cd "$HOME/naveed"
 
