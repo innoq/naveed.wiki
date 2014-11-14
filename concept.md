@@ -1,3 +1,6 @@
+**NOTE:** largely obsolete
+
+
     GET /admin
 
     GET /apps  -->  [{ ID, URI, name }]
