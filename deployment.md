@@ -4,8 +4,8 @@ assumptions:
 * Go was [installed](https://golang.org/doc/install#tarball_non_standard) to
   `~/go`
 * custom `GOPATH` to [avoid global packages](avoiding-global-packages)
-* served via reverse proxy (thus internal vs. external)
-* defaults host, port etc. as per `naveed.ini`
+* default configuration (host, port etc. as per `naveed.ini`)
+* served via reverse proxy (thus internal vs. external host in configuration)
 
 (re)start script:
 
